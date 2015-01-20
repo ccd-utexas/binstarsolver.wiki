@@ -1,1 +1,1 @@
-[Example IPython Notebook](http://nbviewer.ipython.org/gist/stharrold/e481d1239fd0e47e77bd)
+1. [Example IPython Notebook](http://nbviewer.ipython.org/gist/stharrold/e481d1239fd0e47e77bd)
