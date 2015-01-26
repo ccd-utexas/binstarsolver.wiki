@@ -1,1 +1,1 @@
-1. [Example IPython Notebook](http://nbviewer.ipython.org/gist/ccd-admin/d8f5b4b65115fe7e510a)
+1. [IPython Notebook with example use of binstarsolver](http://nbviewer.ipython.org/gist/ccd-admin/d8f5b4b65115fe7e510a)
