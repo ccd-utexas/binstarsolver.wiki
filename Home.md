@@ -6,4 +6,4 @@ Please feel free to post examples using the [binstarsolver](https://pypi.python.
 
 For the Q&A forum, please see the Google group: https://groups.google.com/forum/#!forum/binstarsolver
 
-Got a second for a [user surve](https://docs.google.com/forms/d/1vneANTMMaOdQSRvIm2OJYItgaTTbp4f9EM8ImKqwD-g/viewform)? I'd love your feedback! Thank you for being part of open science. (All survey responses are anonymous.)
+Got a second for a [user survey](https://docs.google.com/forms/d/1vneANTMMaOdQSRvIm2OJYItgaTTbp4f9EM8ImKqwD-g/viewform)? I'd love your feedback! Thank you for being part of open science. (All survey responses are anonymous.)
